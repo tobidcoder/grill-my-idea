@@ -52,6 +52,15 @@ Grill my pitch deck (attach it)
 Skip to the verdict
 ```
 
+## More founder skills
+
+- ✍️ [sound-like-me](https://github.com/tobidcoder/sound-like-me): Write posts, emails and landing pages in your own voice, with zero AI slop.
+- 📡 [market-pulse](https://github.com/tobidcoder/market-pulse): What people said about any topic in the last 30 days, turned into a report and content ideas. No API keys.
+- 🔁 [handoff-pro](https://github.com/tobidcoder/handoff-pro): Save your AI session so the next session, agent or teammate can resume.
+- ✂️ [lean-mode](https://github.com/tobidcoder/lean-mode): Shorter answers at three levels that never cut code, numbers or warnings.
+
+If this saved you time, a ⭐ helps others find it.
+
 ## License
 
 MIT
