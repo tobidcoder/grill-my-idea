@@ -21,6 +21,8 @@ Restate the idea in two sentences and ask "Is that right?" only if you genuinely
 
 Default panel: **Investor**, **Customer**, **CTO / Operator**. Swap in a role when the user asks for one or when the idea calls for it (e.g. **Regulator** for fintech/health, **Channel partner** for B2B2C, **Lender** for capital-heavy businesses).
 
+If the market is outside the US/EU, ground questions in local reality: payment rails and cash habits, currency risk, power and connectivity, trust and distribution channels (e.g. WhatsApp, agents, markets), and local regulators.
+
 ## Step 3 — Grill, one round at a time
 
 Ask questions in rounds of **3 to 5**, rotating voices. Label each question with who is asking. Wait for answers before the next round. Run 2 to 4 rounds; stop early when the big unknowns are answered.
